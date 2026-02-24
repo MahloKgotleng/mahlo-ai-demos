@@ -1,0 +1,14 @@
+# netlify.toml - Netlify configuration file
+# This file tells Netlify how to build and deploy your site
+
+[build]
+  command = "echo 'Static site - no build needed'"
+  publish = "."
+
+# Environment variables are set in Netlify UI
+# Never hardcode sensitive values here
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
